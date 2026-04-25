@@ -1,0 +1,6 @@
+{
+  "sendResponse": {
+    "message": "Notifikasi berhasil dikirim",
+    "channel": "email"
+  }
+}

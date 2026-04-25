@@ -1,0 +1,29 @@
+.table-wrapper {
+  overflow: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+  background: rgba(255,255,255,0.03);
+}
+
+.table th,
+.table td {
+  padding: 16px 18px;
+  text-align: left;
+  border-bottom: 1px solid rgba(156, 182, 212, 0.1);
+}
+
+.table th {
+  color: var(--color-text);
+  background: rgba(255,255,255,0.04);
+  font-weight: 700;
+}
+
+.table td {
+  color: var(--color-text-soft);
+}

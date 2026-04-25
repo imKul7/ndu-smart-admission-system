@@ -1,0 +1,11 @@
+{
+  "registerRequest": {
+    "fullName": "Dinda Prameswari",
+    "email": "dinda@example.com",
+    "password": "secret123"
+  },
+  "registerResponse": {
+    "message": "Akun berhasil dibuat",
+    "userId": 101
+  }
+}

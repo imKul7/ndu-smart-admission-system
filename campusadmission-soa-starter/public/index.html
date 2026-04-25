@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nusantara Digital University | Smart Admission System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/main.css" />
+</head>
+<body data-page="home">
+
+<header class="navbar" data-navbar>
+  <div class="container navbar-inner">
+    <a class="navbar-brand" href="./index.html" aria-label="Nusantara Digital University">
+      <img src="./assets/images/logo.svg" alt="Nusantara Digital University" />
+      <div class="brand-text">
+        <strong>Nusantara Digital University</strong>
+        <span>Smart Admission System</span>
+      </div>
+    </a>
+
+    <nav class="navbar-menu" aria-label="Navigasi utama">
+      <a class="nav-link" href="./index.html" data-nav-page="home">Beranda</a>
+      <a class="nav-link" href="#layanan">Layanan</a>
+      <a class="nav-link" href="#alur">Alur PMB</a>
+      <a class="nav-link" href="./pages/registration-form.html" data-nav-page="registrationForm">Form PMB</a>
+      <a class="nav-link" href="./pages/faq.html" data-nav-page="faq">FAQ</a>
+    </nav>
+
+    <div class="navbar-actions">
+      <a class="btn btn-secondary desktop-only" href="./pages/login.html">Masuk</a>
+      <a class="btn btn-primary desktop-only" href="./pages/register.html">Daftar Sekarang</a>
+
+      <button class="nav-toggle" type="button" aria-label="Buka menu" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="navbar-mobile" data-nav-mobile>
+    <div class="container navbar-mobile-inner">
+      <a class="nav-link" href="./index.html" data-nav-page="home">Beranda</a>
+      <a class="nav-link" href="#layanan">Layanan</a>
+      <a class="nav-link" href="#alur">Alur PMB</a>
+      <a class="nav-link" href="./pages/registration-form.html" data-nav-page="registrationForm">Form PMB</a>
+      <a class="nav-link" href="./pages/faq.html" data-nav-page="faq">FAQ</a>
+
+      <div class="mobile-actions">
+        <a class="btn btn-secondary" href="./pages/login.html">Masuk</a>
+        <a class="btn btn-primary" href="./pages/register.html">Daftar Sekarang</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+  <main class="page-shell fade-in">
+
+<section class="hero">
+  <div class="hero-glow hero-glow-one"></div>
+  <div class="hero-glow hero-glow-two"></div>
+
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        PMB 2025 Dibuka • Smart Admission • SOA Ready
+      </div>
+
+      <h1>
+        Sistem PMB Kampus yang
+        <span class="hero-title-gradient">modern, terintegrasi, dan profesional</span>
+      </h1>
+
+      <p class="hero-description">
+        NDU Smart Admission SOA membantu calon mahasiswa melakukan pendaftaran secara mudah,
+        mulai dari pembuatan akun, pengisian formulir, upload dokumen, pembayaran,
+        hingga melihat hasil seleksi dalam satu portal terpadu.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="./pages/register.html">Daftar Sekarang</a>
+        <a class="btn btn-secondary" href="./pages/applicant-dashboard.html">Lihat Demo Dashboard</a>
+      </div>
+
+      <div class="hero-trust">
+        <div class="trust-item">
+          <strong>7+</strong>
+          <span>Service Terintegrasi</span>
+        </div>
+        <div class="trust-item">
+          <strong>24/7</strong>
+          <span>Akses Portal</span>
+        </div>
+        <div class="trust-item">
+          <strong>96%</strong>
+          <span>Alur Lebih Efisien</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual float-slow">
+      <div class="hero-dashboard-card">
+        <div class="hero-card-header">
+          <div>
+            <span class="eyebrow">Smart Admission Dashboard</span>
+            <h3>Status Pendaftaran</h3>
+          </div>
+          <span class="badge badge-info">Aktif</span>
+        </div>
+
+        <div class="admission-profile">
+          <div class="profile-avatar">PM</div>
+          <div>
+            <strong>Putra Mahasiswa</strong>
+            <span>Calon Mahasiswa • Teknik Informatika</span>
+          </div>
+        </div>
+
+        <div class="admission-steps">
+          <div class="admission-step is-done">
+            <span>1</span>
+            <div>
+              <strong>Akun Terdaftar</strong>
+              <p>Auth Service berhasil memvalidasi akun.</p>
+            </div>
+          </div>
+
+          <div class="admission-step is-done">
+            <span>2</span>
+            <div>
+              <strong>Formulir Lengkap</strong>
+              <p>Registration Service menyimpan data PMB.</p>
+            </div>
+          </div>
+
+          <div class="admission-step is-active">
+            <span>3</span>
+            <div>
+              <strong>Verifikasi Dokumen</strong>
+              <p>Document Service sedang memeriksa berkas.</p>
+            </div>
+          </div>
+
+          <div class="admission-step">
+            <span>4</span>
+            <div>
+              <strong>Pembayaran</strong>
+              <p>Payment Service menunggu konfirmasi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-service-row">
+          <span class="badge badge-soft">Auth</span>
+          <span class="badge badge-soft">Applicant</span>
+          <span class="badge badge-soft">Document</span>
+          <span class="badge badge-soft">Payment</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="metric-banner surface-panel">
+      <div>
+        <span class="eyebrow">Keunggulan</span>
+        <h2>Portal PMB yang kelihatan serius dari tampilan sampai struktur</h2>
+        <p>Cocok untuk tugas mata kuliah Arsitektur Berbasis Layanan karena bukan cuma bagus di UI, tapi juga punya pembagian service yang jelas.</p>
+      </div>
+      <div class="inline-list">
+        <span class="pricing-pill">UI modern</span>
+        <span class="pricing-pill">Navbar premium</span>
+        <span class="pricing-pill">Dashboard detail</span>
+        <span class="pricing-pill">SOA blueprint</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="layanan">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Service-Oriented Architecture</span>
+        <h2>Modul layanan yang membuat PMB terintegrasi</h2>
+        <p>
+          Setiap proses pendaftaran dipisahkan menjadi service yang punya tugas jelas,
+          sehingga mudah dijelaskan sebagai service contract saat presentasi.
+        </p>
+      </div>
+
+      <a class="btn btn-secondary" href="./pages/soa-blueprint.html">Lihat Blueprint SOA</a>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-card card-hover">
+        <div class="service-card-top">
+          <div class="icon-box">01</div>
+          <span class="service-tag">Core</span>
+        </div>
+        <h3>Auth Service</h3>
+        <p>Mengelola registrasi akun, login, hak akses calon mahasiswa, dan admin.</p>
+        <ul>
+          <li>Register account</li>
+          <li>Login validation</li>
+          <li>Role access</li>
+        </ul>
+      </article>
+
+      <article class="service-card card-hover">
+        <div class="service-card-top">
+          <div class="icon-box">02</div>
+          <span class="service-tag">Applicant</span>
+        </div>
+        <h3>Applicant Service</h3>
+        <p>Menyimpan biodata calon mahasiswa, asal sekolah, kontak, dan data wali.</p>
+        <ul>
+          <li>Personal data</li>
+          <li>School origin</li>
+          <li>Parent data</li>
+        </ul>
+      </article>
+
+      <article class="service-card card-hover">
+        <div class="service-card-top">
+          <div class="icon-box">03</div>
+          <span class="service-tag">PMB</span>
+        </div>
+        <h3>Registration Service</h3>
+        <p>Mengelola formulir PMB, pilihan jalur masuk, program studi, dan status pendaftaran.</p>
+        <ul>
+          <li>Admission path</li>
+          <li>Study program</li>
+          <li>Registration status</li>
+        </ul>
+      </article>
+
+      <article class="service-card card-hover">
+        <div class="service-card-top">
+          <div class="icon-box">04</div>
+          <span class="service-tag">Files</span>
+        </div>
+        <h3>Document Service</h3>
+        <p>Mengelola upload berkas, checklist dokumen, dan proses verifikasi oleh admin.</p>
+        <ul>
+          <li>Document upload</li>
+          <li>Checklist status</li>
+          <li>Admin verification</li>
+        </ul>
+      </article>
+
+      <article class="service-card card-hover">
+        <div class="service-card-top">
+          <div class="icon-box">05</div>
+          <span class="service-tag">Finance</span>
+        </div>
+        <h3>Payment Service</h3>
+        <p>Mengelola invoice, biaya pendaftaran, bukti pembayaran, dan status validasi.</p>
+        <ul>
+          <li>Invoice generation</li>
+          <li>Payment proof</li>
+          <li>Payment validation</li>
+        </ul>
+      </article>
+
+      <article class="service-card card-hover">
+        <div class="service-card-top">
+          <div class="icon-box">06</div>
+          <span class="service-tag">Decision</span>
+        </div>
+        <h3>Selection Service</h3>
+        <p>Mengelola hasil seleksi, status kelulusan, dan pengumuman calon mahasiswa baru.</p>
+        <ul>
+          <li>Selection result</li>
+          <li>Admission decision</li>
+          <li>Result publication</li>
+        </ul>
+      </article>
+
+      <article class="service-card service-card-wide card-hover">
+        <div class="service-card-top">
+          <div class="icon-box">07</div>
+          <span class="service-tag">Integration</span>
+        </div>
+        <h3>Notification Service</h3>
+        <p>
+          Mengirim informasi status pendaftaran kepada calon mahasiswa, seperti verifikasi dokumen,
+          pembayaran berhasil, dan hasil seleksi.
+        </p>
+        <ul>
+          <li>Status notification</li>
+          <li>Email simulation</li>
+          <li>Admission timeline</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="alur">
+  <div class="container feature-strip">
+    <article class="program-showcase">
+      <div class="section-mini-heading">
+        <span class="eyebrow">Program Studi</span>
+        <h2>Pilihan program unggulan untuk calon mahasiswa</h2>
+        <p>Setiap program ditampilkan dengan informasi ringkas, jelas, dan meyakinkan.</p>
+      </div>
+
+      <div class="program-grid">
+        <div class="program-card-premium card-hover">
+          <div class="program-card-top">
+            <span class="badge badge-info">S1</span>
+            <span class="program-quota">Kuota 180</span>
+          </div>
+          <h3>Informatika</h3>
+          <p>Fokus pada software engineering, data, cloud computing, dan kecerdasan buatan.</p>
+          <ul>
+            <li>Jalur reguler dan prestasi</li>
+            <li>Biaya mulai Rp 4.200.000</li>
+            <li>Prospek: Software Engineer, Data Analyst</li>
+          </ul>
+        </div>
+
+        <div class="program-card-premium card-hover">
+          <div class="program-card-top">
+            <span class="badge badge-info">S1</span>
+            <span class="program-quota">Kuota 160</span>
+          </div>
+          <h3>Sistem Informasi</h3>
+          <p>Menggabungkan teknologi, analisis proses bisnis, enterprise system, dan data.</p>
+          <ul>
+            <li>Jalur reguler dan beasiswa</li>
+            <li>Biaya mulai Rp 4.000.000</li>
+            <li>Prospek: Business Analyst, IT Consultant</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="admission-flow">
+      <div class="section-mini-heading">
+        <span class="eyebrow">Alur PMB</span>
+        <h2>Proses pendaftaran yang rapi dan mudah dipahami</h2>
+        <p>Setiap tahap terhubung dengan service berbeda agar konsep SOA terlihat jelas.</p>
+      </div>
+
+      <div class="flow-timeline">
+        <div class="flow-item">
+          <div class="flow-number">01</div>
+          <div class="flow-content">
+            <span>Auth Service</span>
+            <h3>Buat akun PMB</h3>
+            <p>Calon mahasiswa membuat akun dan mendapatkan akses ke dashboard pribadi.</p>
+          </div>
+        </div>
+
+        <div class="flow-item">
+          <div class="flow-number">02</div>
+          <div class="flow-content">
+            <span>Registration Service</span>
+            <h3>Lengkapi formulir</h3>
+            <p>Mengisi biodata, asal sekolah, jalur masuk, dan pilihan program studi.</p>
+          </div>
+        </div>
+
+        <div class="flow-item">
+          <div class="flow-number">03</div>
+          <div class="flow-content">
+            <span>Document Service</span>
+            <h3>Upload dokumen</h3>
+            <p>Mengunggah berkas persyaratan dan memantau status verifikasi dokumen.</p>
+          </div>
+        </div>
+
+        <div class="flow-item">
+          <div class="flow-number">04</div>
+          <div class="flow-content">
+            <span>Payment Service</span>
+            <h3>Bayar pendaftaran</h3>
+            <p>Melihat invoice, mengirim bukti pembayaran, dan menunggu validasi admin.</p>
+          </div>
+        </div>
+
+        <div class="flow-item">
+          <div class="flow-number">05</div>
+          <div class="flow-content">
+            <span>Selection Service</span>
+            <h3>Lihat hasil seleksi</h3>
+            <p>Status akhir diumumkan melalui dashboard dan notifikasi sistem.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Arsitektur Layanan</span>
+        <h2>Konsep SOA yang gampang dibawa ke presentasi</h2>
+        <p>Di bawah ini service utama yang bisa kamu jelaskan sebagai service contract dalam tugas kelompok.</p>
+      </div>
+    </div>
+
+    <div class="grid-4">
+      <article class="stat-card">
+        <div class="stat-card-label">Auth Service</div>
+        <div class="stat-card-value">Login</div>
+        <p>Registrasi, login, role, dan keamanan akses.</p>
+      </article>
+      <article class="stat-card">
+        <div class="stat-card-label">Registration Service</div>
+        <div class="stat-card-value">PMB</div>
+        <p>Formulir, nomor pendaftaran, pilihan prodi, jalur masuk.</p>
+      </article>
+      <article class="stat-card">
+        <div class="stat-card-label">Payment Service</div>
+        <div class="stat-card-value">Bayar</div>
+        <p>Invoice, metode bayar, dan status konfirmasi.</p>
+      </article>
+      <article class="stat-card">
+        <div class="stat-card-label">Selection Service</div>
+        <div class="stat-card-value">Hasil</div>
+        <p>Pengumuman lolos, cadangan, atau tidak lolos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <div class="card">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Mulai Sekarang</span>
+          <h2>Starter project ini sudah siap kamu buka di VS Code</h2>
+          <p>Kamu bisa langsung lihat home page, login, register, dashboard, admin, dan struktur folder yang rapi.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./pages/register.html">Coba Halaman Register</a>
+          <a class="btn btn-secondary" href="./pages/admin-dashboard.html">Lihat Dashboard Admin</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="./assets/images/logo.svg" alt="Nusantara Digital University" style="width: 180px; margin-bottom: 14px;" />
+      <p>Portal PMB terintegrasi dengan konsep SOA untuk memudahkan pendaftaran mahasiswa baru secara modern, rapi, dan profesional.</p>
+    </div>
+    <div>
+      <div class="footer-title">Navigasi</div>
+      <ul>
+        <li><a href="./index.html">Beranda</a></li>
+        <li><a href="./pages/register.html">Daftar</a></li>
+        <li><a href="./pages/login.html">Masuk</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Fitur</div>
+      <ul>
+        <li>Dashboard PMB</li>
+        <li>Upload Dokumen</li>
+        <li>Pembayaran</li>
+        <li>Hasil Seleksi</li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Kontak</div>
+      <p>Email: pmb@kampusdemo.ac.id</p>
+      <p>WhatsApp: 0812-3456-7890</p>
+      <p>© <span data-current-year></span> NDU Smart Admission</p>
+    </div>
+  </div>
+</footer>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

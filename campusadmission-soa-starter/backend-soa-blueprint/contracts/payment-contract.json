@@ -1,0 +1,7 @@
+{
+  "invoiceResponse": {
+    "invoiceNumber": "INV-PMB-2025-1007",
+    "amount": 350000,
+    "paymentStatus": "unpaid"
+  }
+}

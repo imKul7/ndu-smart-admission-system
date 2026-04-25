@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - CampusAdmission SOA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body data-page="register">
+
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="navbar-brand" href="../index.html">
+      <img src="../assets/images/logo.svg" alt="CampusAdmission" />
+    </a>
+
+    <nav class="navbar-menu" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html" data-nav-page="home">Beranda</a>
+      <a class="nav-link" href="../pages/registration-form.html" data-nav-page="registrationForm">Form PMB</a>
+      <a class="nav-link" href="../pages/applicant-dashboard.html" data-nav-page="applicantDashboard">Dashboard</a>
+      <a class="nav-link" href="../pages/admin-dashboard.html" data-nav-page="adminDashboard">Admin</a>
+      <a class="nav-link" href="../pages/faq.html" data-nav-page="faq">FAQ</a>
+    </nav>
+
+    <div class="navbar-actions">
+      <a class="btn btn-secondary desktop-only" href="../pages/login.html">Masuk</a>
+      <a class="btn btn-primary desktop-only" href="../pages/register.html">Daftar Sekarang</a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" data-nav-toggle>
+        ☰
+      </button>
+    </div>
+  </div>
+
+  <div class="container navbar-mobile" data-nav-mobile>
+    <a class="nav-link" href="../index.html" data-nav-page="home">Beranda</a>
+    <a class="nav-link" href="../pages/registration-form.html" data-nav-page="registrationForm">Form PMB</a>
+    <a class="nav-link" href="../pages/applicant-dashboard.html" data-nav-page="applicantDashboard">Dashboard</a>
+    <a class="nav-link" href="../pages/admin-dashboard.html" data-nav-page="adminDashboard">Admin</a>
+    <a class="nav-link" href="../pages/faq.html" data-nav-page="faq">FAQ</a>
+    <a class="btn btn-secondary" href="../pages/login.html">Masuk</a>
+    <a class="btn btn-primary" href="../pages/register.html">Daftar Sekarang</a>
+  </div>
+</header>
+
+  <main class="page-shell fade-in">
+
+<section class="section-tight">
+  <div class="container page-header">
+    <div class="page-subtitle">
+      <span class="eyebrow">Auth Service</span>
+      <h1 style="font-size: clamp(2rem, 4vw, 3.4rem);">Buat Akun PMB Baru</h1>
+      <p>Form register untuk calon mahasiswa dengan tampilan lebih modern dan rapi agar nyaman dilihat dosen saat demo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section-tight">
+  <div class="container">
+    <article class="card auth-card">
+      <div class="section-heading">
+        <div>
+          <h2 style="font-size: clamp(1.8rem, 3vw, 2.4rem);">Registrasi Calon Mahasiswa</h2>
+          <p>Isi data awal untuk membuat akun PMB dan lanjut ke formulir pendaftaran.</p>
+        </div>
+        <span class="badge badge-info">Langkah 1 dari 4</span>
+      </div>
+
+      <form id="register-form" class="form-grid" data-register-form>
+  <div class="field">
+    <label for="full-name">Nama Lengkap</label>
+    <input id="full-name" class="input" type="text" placeholder="Nama lengkap" />
+  </div>
+
+  <div class="field">
+    <label for="phone">Nomor WhatsApp</label>
+    <input id="phone" class="input" type="text" placeholder="08xxxxxxxxxx" />
+  </div>
+
+  <div class="field">
+    <label for="register-email">Email</label>
+    <input id="register-email" class="input" type="email" placeholder="nama@email.com" />
+  </div>
+
+  <div class="field">
+    <label for="pathway">Jalur Masuk</label>
+    <select id="pathway" class="select">
+      <option value="">Pilih jalur</option>
+      <option value="Reguler">Reguler</option>
+      <option value="Prestasi">Prestasi</option>
+      <option value="Beasiswa">Beasiswa</option>
+    </select>
+  </div>
+
+  <div class="field">
+    <label for="register-password">Password</label>
+    <input id="register-password" class="input" type="password" placeholder="Buat password" />
+    <button class="btn btn-ghost" type="button" data-password-toggle="register-password">
+      Lihat Password
+    </button>
+  </div>
+
+  <div class="field">
+    <label for="confirm-password">Konfirmasi Password</label>
+    <input id="confirm-password" class="input" type="password" placeholder="Ulangi password" />
+  </div>
+
+  <div class="field field-full checkbox-row">
+    <input id="agreement" type="checkbox" />
+    <label for="agreement">
+      Saya menyetujui syarat pendaftaran dan penggunaan data untuk proses PMB.
+    </label>
+  </div>
+
+  <div class="field field-full form-actions">
+    <button class="btn btn-primary" type="submit">Daftar Akun</button>
+    <a class="btn btn-secondary" href="./login.html">Sudah punya akun</a>
+  </div>
+</form>
+
+      <div class="form-actions">
+        <a class="btn btn-primary" href="./registration-form.html">Buat Akun & Lanjut</a>
+        <a class="btn btn-secondary" href="./login.html">Sudah punya akun</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+  </main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="../assets/images/logo.svg" alt="CampusAdmission" style="width: 180px; margin-bottom: 14px;" />
+      <p>Portal PMB terintegrasi dengan konsep SOA untuk memudahkan pendaftaran mahasiswa baru secara modern, rapi, dan profesional.</p>
+    </div>
+    <div>
+      <div class="footer-title">Navigasi</div>
+      <ul>
+        <li><a href="../index.html">Beranda</a></li>
+        <li><a href="../pages/register.html">Daftar</a></li>
+        <li><a href="../pages/login.html">Masuk</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Fitur</div>
+      <ul>
+        <li>Dashboard PMB</li>
+        <li>Upload Dokumen</li>
+        <li>Pembayaran</li>
+        <li>Hasil Seleksi</li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Kontak</div>
+      <p>Email: pmb@kampusdemo.ac.id</p>
+      <p>WhatsApp: 0812-3456-7890</p>
+      <p>© <span data-current-year></span> CampusAdmission SOA</p>
+    </div>
+  </div>
+</footer>
+
+  <script type="module" src="../assets/js/app.js"></script>
+</body>
+</html>

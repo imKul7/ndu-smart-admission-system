@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOA Blueprint - Nusantara Digital University</title>
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body data-page="soaBlueprint">
+
+<header class="navbar" data-navbar>
+  <div class="container navbar-inner">
+    <a class="navbar-brand" href="../index.html" aria-label="Nusantara Digital University">
+      <img src="../assets/images/logo.svg" alt="Nusantara Digital University" />
+      <div class="brand-text">
+        <strong>Nusantara Digital University</strong>
+        <span>Smart Admission System</span>
+      </div>
+    </a>
+
+    <nav class="navbar-menu" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html">Beranda</a>
+      <a class="nav-link" href="../index.html#layanan">Layanan</a>
+      <a class="nav-link" href="../index.html#alur">Alur PMB</a>
+      <a class="nav-link" href="./registration-form.html">Form PMB</a>
+      <a class="nav-link" href="./faq.html">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-shell">
+  <section class="section-tight">
+    <div class="container page-header">
+      <span class="eyebrow">Service-Oriented Architecture</span>
+      <h1 style="font-size: clamp(2.4rem, 6vw, 5rem);">
+        Blueprint SOA NDU Smart Admission
+      </h1>
+      <p>
+        Halaman ini menjelaskan pembagian service pada sistem PMB terintegrasi
+        Nusantara Digital University.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge badge-info">01</span>
+          <h3>Auth Service</h3>
+          <p>Mengelola register, login, role user, dan session pengguna.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-info">02</span>
+          <h3>Applicant Service</h3>
+          <p>Mengelola biodata calon mahasiswa dan nomor pendaftaran.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-info">03</span>
+          <h3>Registration Service</h3>
+          <p>Mengelola formulir PMB, jalur masuk, pilihan prodi, dan status formulir.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-info">04</span>
+          <h3>Document Service</h3>
+          <p>Mengelola upload dokumen, checklist, dan verifikasi berkas.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-info">05</span>
+          <h3>Payment Service</h3>
+          <p>Mengelola invoice, bukti pembayaran, dan validasi pembayaran.</p>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-info">06</span>
+          <h3>Selection Service</h3>
+          <p>Mengelola hasil seleksi, status diterima, cadangan, atau tidak diterima.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <article class="card">
+        <span class="eyebrow">Communication Flow</span>
+        <h2>Alur Komunikasi Antar Service</h2>
+        <p>
+          Frontend mengirim request ke REST API. Setiap endpoint diarahkan ke route,
+          controller, service, lalu data disimpan sementara di mock database.
+        </p>
+
+        <div class="spacer-24"></div>
+
+        <pre style="white-space: pre-wrap; color: var(--color-text-soft); line-height: 1.8;">
+Frontend
+  ↓
+REST API Express.js
+  ↓
+Routes
+  ↓
+Controllers
+  ↓
+Services
+  ↓
+Mock Database / MySQL tahap lanjut
+        </pre>
+      </article>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="../assets/js/app.js"></script>
+</body>
+</html>

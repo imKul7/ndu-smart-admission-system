@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Calon Mahasiswa - Nusantara Digital University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+</head>
+<body data-page="applicantDashboard">
+
+<header class="navbar" data-navbar>
+  <div class="container navbar-inner">
+    <a class="navbar-brand" href="../index.html" aria-label="Nusantara Digital University">
+      <img src="../assets/images/logo.svg" alt="Nusantara Digital University" />
+      <div class="brand-text">
+        <strong>Nusantara Digital University</strong>
+        <span>Smart Admission System</span>
+      </div>
+    </a>
+
+    <nav class="navbar-menu" aria-label="Navigasi utama">
+      <a class="nav-link" href="../index.html" data-nav-page="home">Beranda</a>
+      <a class="nav-link" href="../pages/registration-form.html" data-nav-page="registrationForm">Form PMB</a>
+      <a class="nav-link" href="../pages/applicant-dashboard.html" data-nav-page="applicantDashboard">Dashboard</a>
+      <a class="nav-link" href="../pages/admin-dashboard.html" data-nav-page="adminDashboard">Admin</a>
+      <a class="nav-link" href="../pages/faq.html" data-nav-page="faq">FAQ</a>
+    </nav>
+
+    <div class="navbar-actions">
+      <a class="btn btn-secondary desktop-only" href="../pages/login.html">Masuk</a>
+      <a class="btn btn-primary desktop-only" href="../pages/register.html">Daftar Sekarang</a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="navbar-mobile" data-nav-mobile>
+    <div class="container navbar-mobile-inner">
+      <a class="nav-link" href="../index.html" data-nav-page="home">Beranda</a>
+      <a class="nav-link" href="../pages/registration-form.html" data-nav-page="registrationForm">Form PMB</a>
+      <a class="nav-link" href="../pages/applicant-dashboard.html" data-nav-page="applicantDashboard">Dashboard</a>
+      <a class="nav-link" href="../pages/admin-dashboard.html" data-nav-page="adminDashboard">Admin</a>
+      <a class="nav-link" href="../pages/faq.html" data-nav-page="faq">FAQ</a>
+
+      <div class="mobile-actions">
+        <a class="btn btn-secondary" href="../pages/login.html">Masuk</a>
+        <a class="btn btn-primary" href="../pages/register.html">Daftar Sekarang</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="page-shell fade-in">
+  <section class="section-tight">
+    <div class="container dashboard-hero">
+      <div>
+        <span class="eyebrow">Applicant Portal</span>
+        <h1>Dashboard Calon Mahasiswa</h1>
+        <p>
+          Pantau seluruh proses PMB mulai dari biodata, dokumen, pembayaran,
+          verifikasi admin, sampai hasil seleksi.
+        </p>
+      </div>
+
+      <div class="dashboard-profile-card">
+        <div class="profile-avatar">ND</div>
+        <div>
+          <strong data-user-name>Mahasiswa</strong>
+          <span data-user-meta>NDU-PMB-2025-0000 • Program Studi</span>
+        </div>
+        <button class="btn btn-secondary" type="button" data-logout>Logout</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container dashboard-layout">
+      <div class="dashboard-status-card">
+        <div>
+          <span class="eyebrow">Admission Progress</span>
+          <h2>Progress Pendaftaran</h2>
+          <p>Progress PMB akan terus diperbarui berdasarkan data service yang terhubung.</p>
+        </div>
+
+        <div class="dashboard-progress-number">
+          <strong>68%</strong>
+          <span>Kelengkapan</span>
+        </div>
+
+        <div class="progress-track">
+          <div class="progress-value" style="width: 68%;"></div>
+        </div>
+      </div>
+
+      <div class="dashboard-stat-grid">
+        <div class="stat-card">
+          <div class="stat-card-label">Nomor Pendaftaran</div>
+          <div class="stat-card-value" data-registration-number>NDU-PMB-2025-0000</div>
+          <p>Data berasal dari Applicant Service.</p>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-card-label">Biodata</div>
+          <div class="stat-card-value">Lengkap</div>
+          <p>Applicant Service sudah menyimpan data utama.</p>
+        </div>
+
+        <div class="stat-card">
+  <div class="stat-card-label">Pembayaran</div>
+  <div class="stat-card-value" data-payment-status>Pending</div>
+  <span class="status-pill" data-payment-pill>Menunggu</span>
+  <p data-payment-note>Invoice menunggu validasi admin.</p>
+</div>
+
+        <div class="stat-card">
+  <div class="stat-card-label">Seleksi</div>
+  <div class="stat-card-value" data-selection-status>Menunggu</div>
+  <span class="status-pill" data-selection-pill>Menunggu</span>
+  <p data-selection-note>Pengumuman dijadwalkan 15 Juli 2025.</p>
+</div>
+
+      <div class="quick-actions dashboard-actions">
+        <a class="card card-hover" href="./registration-form.html">
+          <div class="icon-box">01</div>
+          <h3>Isi Form PMB</h3>
+          <p>Lengkapi biodata, asal sekolah, jalur masuk, dan pilihan program studi.</p>
+        </a>
+
+        <a class="card card-hover" href="./document-upload.html">
+          <div class="icon-box">02</div>
+          <h3>Upload Dokumen</h3>
+          <p>Unggah rapor, ijazah, kartu identitas, dan dokumen pendukung lainnya.</p>
+        </a>
+
+        <a class="card card-hover" href="./payment.html">
+          <div class="icon-box">03</div>
+          <h3>Pembayaran</h3>
+          <p>Lihat invoice pendaftaran dan unggah bukti pembayaran.</p>
+        </a>
+
+        <a class="card card-hover" href="./selection-result.html">
+          <div class="icon-box">04</div>
+          <h3>Hasil Seleksi</h3>
+          <p>Pantau status seleksi dan pengumuman akhir PMB.</p>
+        </a>
+      </div>
+
+      <div class="dashboard-main-grid">
+        <article class="card dashboard-panel">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Admission Timeline</span>
+              <h2>Timeline proses PMB</h2>
+            </div>
+            <span class="badge badge-soft">Registration Service</span>
+          </div>
+
+          <div class="dashboard-timeline">
+            <div class="dashboard-timeline-item is-done">
+              <span></span>
+              <div>
+                <strong>Akun berhasil dibuat</strong>
+                <p>Auth Service memvalidasi akun calon mahasiswa.</p>
+              </div>
+            </div>
+
+            <div class="dashboard-timeline-item is-done">
+              <span></span>
+              <div>
+                <strong>Formulir pendaftaran dikirim</strong>
+                <p>Registration Service menerima data PMB.</p>
+              </div>
+            </div>
+
+            <div class="dashboard-timeline-item is-active">
+              <span></span>
+              <div>
+                <strong>Dokumen sedang diverifikasi</strong>
+                <p>Document Service memeriksa kelengkapan berkas.</p>
+              </div>
+            </div>
+
+            <div class="dashboard-timeline-item">
+              <span></span>
+              <div>
+                <strong>Pembayaran menunggu validasi</strong>
+                <p>Payment Service menunggu konfirmasi admin.</p>
+              </div>
+            </div>
+
+            <div class="dashboard-timeline-item">
+              <span></span>
+              <div>
+                <strong>Hasil seleksi belum diumumkan</strong>
+                <p>Selection Service akan menampilkan status akhir.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dashboard-panel">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Checklist Dokumen</span>
+              <h2>Status kelengkapan berkas</h2>
+            </div>
+            <span class="badge badge-soft">Document Service</span>
+          </div>
+
+          <div class="checklist" data-checklist>
+            <div class="checklist-item">
+              <div>
+                <strong>Loading...</strong>
+                <p>Memuat data dokumen</p>
+              </div>
+              <span class="badge badge-soft">...</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card dashboard-panel">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Notifikasi</span>
+              <h2>Update terbaru akun PMB</h2>
+            </div>
+            <span class="badge badge-soft">Notification Service</span>
+          </div>
+
+          <div class="checklist" data-notifications>
+            <div class="checklist-item">
+              <div>
+                <strong>Loading...</strong>
+                <p>Memuat notifikasi</p>
+              </div>
+              <span class="badge badge-soft">...</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="../assets/images/logo.svg" alt="Nusantara Digital University" style="width: 64px; margin-bottom: 14px;" />
+      <p>Portal PMB terintegrasi dengan konsep SOA untuk memudahkan pendaftaran mahasiswa baru secara modern, rapi, dan profesional.</p>
+    </div>
+    <div>
+      <div class="footer-title">Navigasi</div>
+      <ul>
+        <li><a href="../index.html">Beranda</a></li>
+        <li><a href="../pages/register.html">Daftar</a></li>
+        <li><a href="../pages/login.html">Masuk</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Fitur</div>
+      <ul>
+        <li>Dashboard PMB</li>
+        <li>Upload Dokumen</li>
+        <li>Pembayaran</li>
+        <li>Hasil Seleksi</li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-title">Kontak</div>
+      <p>Email: pmb@ndu.ac.id</p>
+      <p>WhatsApp: 0812-3456-7890</p>
+      <p>© <span data-current-year></span> Nusantara Digital University</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="../assets/js/app.js"></script>
+</body>
+</html>

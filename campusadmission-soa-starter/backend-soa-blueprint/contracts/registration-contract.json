@@ -1,0 +1,15 @@
+{
+  "submitRequest": {
+    "schoolName": "SMA Negeri 1",
+    "graduationYear": "2025",
+    "pathway": "Reguler",
+    "choices": [
+      "Informatika",
+      "Sistem Informasi"
+    ]
+  },
+  "submitResponse": {
+    "message": "Form pendaftaran berhasil disimpan",
+    "status": "submitted"
+  }
+}

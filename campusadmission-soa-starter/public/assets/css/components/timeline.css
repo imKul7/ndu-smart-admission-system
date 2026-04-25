@@ -1,0 +1,27 @@
+.timeline {
+  display: grid;
+  gap: 16px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.timeline-marker {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--color-border);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.timeline-content {
+  padding-bottom: 6px;
+}
